@@ -73,6 +73,15 @@ inference visualization
 <img width="1991" height="829" alt="inference_visualisation" src="https://github.com/user-attachments/assets/ed056334-a315-4659-bc29-077370e5add6" />
 
 
+## Segformer-b2 vs baseline
+
+<img width="1094" height="693" alt="segf-b2" src="https://github.com/user-attachments/assets/2f27e1fc-9eae-4726-831c-ccf94a1d1f2b" />
+
+
+example of inference
+
+<img width="1595" height="393" alt="segf-b2_visual" src="https://github.com/user-attachments/assets/60dafc4e-de3c-4e69-9b7a-d088451f7e65" />
+
 
 
 
