@@ -62,22 +62,18 @@ pipeline (weighted cross-entropy as loss function + data augmentation) 13 epoch
 <img width="188" height="356" alt="image" src="https://github.com/user-attachments/assets/9d2c2b46-e8f9-429f-81b8-492de2b53ab0" />
 
 
-## Linknet experiment
+## 3 new models, trained on 1920 -> 1280 reduced dataset. 
 
-Also, we explored computing capabilities of lightweight model - Linknet, also segmentation model. We used 10 times reduced dataset, ran it on 10 epochs for about 10 minutes (no GPU used). Surely, due to reduced datatset there is significant probability of missing rare categories such as "human" or "sign".
+IoU on validation
 
-| Epoch | Train Loss | Val Loss | mIoU | Pixel Accuracy (%) |
-| :---: | :---: | :---: | :---: | :---: |
-| **1 / 10** | 2.4985 | 2.2624 | 0.0820 | 36.31% |
-| **2 / 10** | 1.9592 | 1.5831 | 0.0879 | 56.23% |
-| **3 / 10** | 1.4429 | 1.2079 | 0.1783 | 72.92% |
-| **4 / 10** | 1.1966 | 1.0519 | 0.1846 | 73.94% |
-| **5 / 10** | 1.0528 | 0.8923 | 0.1886 | 77.39% |
-| **6 / 10** | 0.9037 | 0.8197 | 0.1897 | 77.97% |
-| **7 / 10** | 0.8622 | 0.7861 | 0.1920 | 77.70% |
-| **8 / 10** | 0.7759 | 0.7181 | 0.1932 | 78.29% |
-| **9 / 10** | 0.7408 | 0.6822 | **0.1969** | **78.85%** |
-| **10 / 10**| **0.7171** | **0.6608** | 0.1927 | 78.22% |
+<img width="1935" height="1185" alt="image" src="https://github.com/user-attachments/assets/8f7a0ca4-3038-47d5-8dce-ca38266e4046" />
+
+inference visualization
+
+<img width="1991" height="829" alt="inference_visualisation" src="https://github.com/user-attachments/assets/ed056334-a315-4659-bc29-077370e5add6" />
+
+
+
 
 
 ## AI usage
