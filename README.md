@@ -64,6 +64,7 @@ pipeline (weighted cross-entropy as loss function + data augmentation) 13 epoch
 
 ## 3 new models, trained on 1920 -> 1280 reduced dataset. 
 
+Trained and tested on Goose-Ex dataset.
 IoU on validation
 
 <img width="1935" height="1185" alt="image" src="https://github.com/user-attachments/assets/8f7a0ca4-3038-47d5-8dce-ca38266e4046" />
@@ -74,16 +75,18 @@ inference visualization
 
 
 ## Segformer-b2 vs baseline
-
+Both models were evaluated on the same **962 unseen test images** at full resolution using the exact same protocol: mean per-image IoU across the **11 valid GOOSE supercategories** (`void` excluded; U-Net scored `0.3027` when `void` is included)
 <img width="1094" height="693" alt="segf-b2" src="https://github.com/user-attachments/assets/2f27e1fc-9eae-4726-831c-ccf94a1d1f2b" />
 
 
-example of inference
+### example of inference
+Test image | ground truth | SegFormerB2 prediction
 
 <img width="1595" height="393" alt="segf-b2_visual" src="https://github.com/user-attachments/assets/60dafc4e-de3c-4e69-9b7a-d088451f7e65" />
 
 
-
+## Important
+Change paths to proper ones before running scripts.
 
 ## AI usage
 
