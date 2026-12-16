@@ -90,8 +90,8 @@ Gemini - data preprocessing, also metrics evaluation discussed
 
 | Member | Contribution |
 |---|---|
-| Artur Rudish | 60% |
-| Denys Marchenko | 40% |
+| Artur Rudish | 40% |
+| Denys Marchenko | 60% |
 
 Both members agree with the above distribution.
 
