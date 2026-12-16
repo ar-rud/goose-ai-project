@@ -8,7 +8,12 @@
 | Artur Rudish | [@ar-rud](https://github.com/ar-rud) | training, metrics evaluation, prediction |
 | Denys Marchenko | [@SpyderEater](https://github.com/SpyderEater) | Data pipeline, modeling, lightweight Linknet exploring |
 
+
 ## Data
+
+Data loading:
+use this [repo](https://github.com/FraunhoferIOSB/goose_dataset/tree/main)   to see instructions on hoe to prepare dataset
+
 
 <img width="2339" height="693" alt="image" src="https://github.com/user-attachments/assets/0f51e4f8-41b8-4c26-b380-882e9e393b2b" />
 
